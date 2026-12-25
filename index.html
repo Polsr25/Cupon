@@ -1,0 +1,30 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feliz Navidad, mi amor</title>
+<style>
+body{margin:0;min-height:100svh;display:grid;place-content:center;justify-items:center;gap:20px;background:radial-gradient(ellipse,#216052,#062b27 80%)}svg{width:min(90vw,62svh,510px);height:auto;filter:drop-shadow(0 18px 26px #00181390)}button{background:#fff3db;border:0;border-radius:40px;color:#124339;font:bold 15px system-ui;padding:14px 26px;cursor:pointer;position:relative}button:hover{background:#ffd68b}i{position:fixed;top:-10px;background:white;border-radius:100%;pointer-events:none;animation:caer linear infinite}@keyframes caer{to{transform:translate(3vw,105vh)}}@media(prefers-reduced-motion:reduce){i{display:none}}
+</style>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 760" width="600" height="760" role="img" aria-label="Feliz Navidad, mi amor. Válido para unos zapatos (tacos)">
+<defs>
+<linearGradient id="red" x2=".6" y2="1"><stop stop-color="#790d29"/><stop offset=".5" stop-color="#ed3641"/><stop offset="1" stop-color="#840e2a"/></linearGradient>
+<g id="shoe"><path fill="#710c25" d="M10 67L18 163H25Q24 91 61 78Z"/><path fill="#e4a166" d="M6 12Q46 8 90 83L148 119L213 141L160 160L78 95L10 58Z"/>
+<path fill="url(#red)" d="M6 12Q-7 51 10 75C83 68 114 174 165 166Q226 161 248 145Q206 112 151 109C105 163 58 19 6 12Z"/>
+<path d="M10 75C83 68 114 174 165 166Q226 161 248 145" fill="none" stroke="#ba8337" stroke-width="4"/>
+<path d="M165 115Q188 114 214 131" stroke="#ffafa0" stroke-width="4" fill="none"/>
+<path fill="#ba1933" d="M157 109Q105 69 124 116L157 112Q194 122 183 84Z"/><circle cx="155" cy="109" r="9" fill="#efbf60"/></g>
+<path id="star" d="M0-20Q2-2 15 0Q2 2 0 20Q-2 2-15 0Q-2-2 0-20" fill="#ca913e"/>
+</defs>
+<path fill="#fff6e3" d="M20 0H580Q600 0 600 20V513a26 26 0 0 0 0 52V740Q600 760 580 760H20Q0 760 0 740V565a26 26 0 0 0 0-52V20Q0 0 20 0"/>
+<path fill="none" stroke="#bd9044" stroke-width="2" d="M17 500V45Q45 45 45 17H555Q555 45 583 45V500M17 578V715Q45 715 45 743H555Q555 715 583 715V578M36 539H564" stroke-dasharray="none"/>
+<path d="M36 539H564" stroke="#fff6e3" stroke-width="4" stroke-dasharray="6 9"/>
+<g text-anchor="middle" font-family="Georgia,serif" fill="#174b3c">
+<text x="300" y="74" font-family="sans-serif" font-size="18" letter-spacing="5">CUPÓN DE REGALO</text>
+<g fill="#a41530" font-style="italic"><text x="300" y="166" font-size="73">Feliz Navidad,</text><text x="300" y="235" font-size="70">mi amor</text></g>
+<ellipse cx="300" cy="476" rx="181" ry="12" fill="#f3dfbd"/>
+<use xlink:href="#shoe" transform="translate(243 268) scale(.97)"/><use xlink:href="#shoe" transform="translate(119 291) scale(1.1)"/>
+<use xlink:href="#star" x="96" y="259"/><use xlink:href="#star" x="481" y="309"/><use xlink:href="#star" x="412" y="252"/><use xlink:href="#star" x="77" y="429"/>
+<text x="300" y="597" font-size="28">Válido para unos</text><text x="300" y="662" font-size="54" font-style="italic">zapatos (tacos)</text><text x="300" y="719" font-size="36" fill="#b21330">♥</text>
+</g></svg>
+<button>↓ Guardar cupón como imagen</button>
+<script>
+for(let n=0;n<80;n++){let i=document.createElement('i');i.style.cssText='left:'+Math.random()*96+'%;width:'+(2+Math.random()*4)+'px;aspect-ratio:1;opacity:.6;animation-duration:'+(6+Math.random()*12)+'s;animation-delay:-'+Math.random()*18+'s';document.body.prepend(i)}
+document.querySelector('button').onclick=()=>{let img=new Image;img.onload=()=>{let c=document.createElement('canvas');c.width=1800;c.height=2280;c.getContext('2d').drawImage(img,0,0,1800,2280);let a=document.createElement('a');a.download='CuponNavidad.png';a.href=c.toDataURL();a.click()};img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(document.querySelector('svg')))}
+</script></html>
